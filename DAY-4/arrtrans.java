@@ -6,8 +6,8 @@ public class arrtrans{
 		int row = sc.nextInt();
 		System.out.print("Enter number of columns : ");
 		int column = sc.nextInt();
-		int[][] arr = new int[row][column];
-		int[][] tra = new int[row][column];
+		int[][] arr = new int[column][row];
+		int[][] tra = new int[column][row];
 		for(int i = 0; i < row; i++){
 			for(int j = 0; j < column; j++){
 			System.out.print("Enter value for array(" + i + ", " + j + ") : ");
