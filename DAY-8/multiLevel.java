@@ -26,5 +26,5 @@ void main(){
 	Main3 m = new Main3();
 	m.mobile();
 	m.bike();
-	m.speed();
+	m.speed(); 
 }
